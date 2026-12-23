@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Environment secrets
+.env
+*.token
+credentials.json
+
+# Original datasets
+data/raw/*
+!data/raw/README.md
+
+# Large processed datasets
+data/processed/*.tif
+data/processed/*.tiff
+data/processed/*.gpkg
+
+# Large reference datasets
+data/reference/*.tif
+data/reference/*.tiff
+data/reference/*.gpkg
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+
+# QGIS temporary files
+*.qgz~
+*.qgs~

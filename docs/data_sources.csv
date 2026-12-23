@@ -1,0 +1,6 @@
+Dataset,Provider,Resolution,Years,Format,Purpose,Source,Status
+GLC_FCS30D,Chinese Academy of Sciences,30m,2000-2022,GeoTIFF,Land-cover change,https://doi.org/10.5194/essd-16-1353-2024,Pending
+GHS-BUILT-S,European Commission JRC,100m,2000-2020,GeoTIFF,Built-up validation,https://human-settlement.emergency.copernicus.eu/ghs_buS2023.php,Pending
+Sentinel-2,ESA/Copernicus,10m,2020,GeoTIFF,Visual validation,https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_SR_HARMONIZED,Pending
+Copernicus DEM,ESA/Copernicus,30m,Latest,GeoTIFF,Elevation and terrain,https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM,Pending
+OpenStreetMap,OpenStreetMap contributors,Variable,Latest,GeoPackage,Transport network,https://download.geofabrik.de/africa/nigeria/,Pending
