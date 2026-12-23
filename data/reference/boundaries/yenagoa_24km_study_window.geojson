@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "yenagoa_24km_study_window",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32632" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Yenagoa_24km_Study_Window" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 209756.410972482699435, 533932.005803882144392 ], [ 209756.410972482699435, 557932.005803882144392 ], [ 185756.410972482699435, 557932.005803882144392 ], [ 185756.410972482699435, 533932.005803882144392 ], [ 209756.410972482699435, 533932.005803882144392 ] ] ] } }
+]
+}

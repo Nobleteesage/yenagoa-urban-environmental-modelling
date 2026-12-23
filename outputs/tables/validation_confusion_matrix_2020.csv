@@ -1,0 +1,7 @@
+,Predicted_Cropland,Predicted_Vegetation,Predicted_Wetland,Predicted_Built-up,Predicted_Bare land,Predicted_Water
+Actual_Cropland,120,371,7,65,0,4
+Actual_Vegetation,269,523994,1491,22743,36,1010
+Actual_Wetland,1,2739,2067,103,17,2359
+Actual_Built-up,67,19819,56,34775,4,94
+Actual_Bare land,0,22,12,1,4,26
+Actual_Water,5,1368,3323,35,48,24382
