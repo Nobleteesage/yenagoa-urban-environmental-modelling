@@ -55,3 +55,24 @@ from processed data.
 
 Phase 1: Project setup.
 Phase 2: Data acquisition and preparation.
+
+
+## Project Visual Results
+
+### Study Area
+![Yenagoa Study Area](reports/screenshots/01_yenagoa_lga_boundary.png)
+
+### Historical Land Cover Classification
+
+| 2000 | 2010 | 2020 |
+|---|---|---|
+| ![2000](outputs/maps/05_yenagoa_landcover_2000.png) | ![2010](outputs/maps/06_yenagoa_landcover_2010.png) | ![2020](outputs/maps/07_yenagoa_landcover_2020.png) |
+
+### Land-Cover Change (2000–2020)
+![Land Cover Change](outputs/maps/08_yenagoa_change_2000_2020.png)
+
+### 2030 Land-Cover Projection
+![2030 Projection](outputs/maps/12_landcover_projection_2030.png)
+
+### Spatial Clustering Analysis
+![Built-up LISA Clusters](outputs/maps/13_lisa_builtup_clusters_2020.png)
